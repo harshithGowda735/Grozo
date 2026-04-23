@@ -2,7 +2,7 @@ const verifyEmailTemplate = ({ name, url }) => {
   return `
     <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; max-width: 600px; margin: 0 auto; border: 1px solid #e0e0e0; border-radius: 12px; overflow: hidden;">
       <div style="background-color: #000000; padding: 20px; text-align: center;">
-        <h1 style="color: #ffffff; margin: 0; font-size: 24px; letter-spacing: 1px;">Binkeyit</h1>
+        <h1 style="color: #ffffff; margin: 0; font-size: 24px; letter-spacing: 1px;">Grozo</h1>
       </div>
 
       <div style="padding: 40px 30px; background-color: #ffffff; line-height: 1.6;">
